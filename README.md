@@ -25,7 +25,7 @@ void task(void *_)
 
 int main()
 {
-    // Initialize the environment
+    // Initialize the environment.
     async_init_environment();
 
     // Create three coroutines with IDs 1, 2, and 3.
